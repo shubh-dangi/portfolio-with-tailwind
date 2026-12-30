@@ -4,3 +4,31 @@
 @source "./index.html";
 @source "./script.js";
 @custom-variant dark (&:where(.dark-mode, .dark-mode *));
+
+@theme inline {
+  --color-page: var(--page);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-surface: var(--surface);
+  --color-tint: var(--tint);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-line: var(--line);
+  --color-field-border: var(--field-border);
+  --color-error: var(--error);
+  --color-success: var(--success);
+  --font-hand: "Caveat", cursive;
+}
+
+@theme {
+  --breakpoint-lg: 56.3125rem;
+  --animate-fade-in: fade-in 0.65s ease-out;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
+}

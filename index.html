@@ -17,26 +17,31 @@
     <a class="skip-link" href="#main">Skip to main content</a>
     <!-- 1. Navbar -->
     <header>
-        <nav class="navbar" aria-label="Main">
-            <a href="#home" class="logo"><span>SD</span> <strong>Shubham.</strong></a>
+        <nav class="navbar mx-auto mt-4 flex w-[90%] max-w-[1150px] flex-wrap items-center justify-between gap-2 rounded-[30px] bg-surface p-2.5 inset-ring inset-ring-line max-[361px]:gap-1 sm:rounded-3xl lg:mt-[15px] lg:flex-nowrap lg:gap-4 lg:rounded-full" aria-label="Main">
+            <a href="#home" class="flex items-center gap-2.5 whitespace-nowrap max-[361px]:gap-1.5">
+                <span class="flex size-11 items-center justify-center rounded-full bg-accent text-[20px] text-on-accent max-[361px]:size-[34px] max-[361px]:text-[16px]">SD</span>
+                <strong class="font-hand text-[30px] leading-none max-[361px]:text-[22px]">Shubham.</strong>
+            </a>
 
-            <button type="button" class="menu-toggle" aria-label="Navigation menu"
+            <button type="button" class="menu-toggle peer group ml-auto grid place-content-center gap-[5px] sm:hidden size-11 cursor-pointer rounded-full border-0 bg-tint p-0 text-accent hover:bg-accent hover:text-on-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-safe:transition motion-safe:hover:-translate-y-0.5" aria-label="Navigation menu"
                 aria-expanded="false" aria-controls="nav-links" hidden>
-                <span></span><span></span><span></span>
+                <span class="h-0.5 w-5 bg-current group-aria-expanded:translate-y-[7px] group-aria-expanded:rotate-45"></span>
+                <span class="h-0.5 w-5 bg-current group-aria-expanded:opacity-0"></span>
+                <span class="h-0.5 w-5 bg-current group-aria-expanded:-translate-y-[7px] group-aria-expanded:-rotate-45"></span>
             </button>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact" class="contact-btn">Contact</a></li>
+            <ul class="order-2 hidden basis-full list-none flex-col justify-evenly gap-1 border-t border-solid border-line pt-1.5 text-center text-[14px] peer-aria-expanded:flex sm:flex sm:flex-row sm:items-center sm:border-0 sm:pt-0 sm:text-[15px] lg:order-none lg:flex-1 lg:justify-center lg:gap-6" id="nav-links">
+                <li class="lg:ml-auto"><a class="block py-2.5 hover:text-accent" href="#home">Home</a></li>
+                <li><a class="block py-2.5 hover:text-accent" href="#about">About</a></li>
+                <li><a class="block py-2.5 hover:text-accent" href="#skills">Skills</a></li>
+                <li><a class="block py-2.5 hover:text-accent" href="#projects">Projects</a></li>
+                <li><a class="block py-2.5 hover:text-accent" href="#education">Education</a></li>
+                <li class="lg:ml-auto"><a href="#contact" class="block rounded-full bg-tint px-5 py-2.5 text-accent hover:bg-accent hover:text-on-accent motion-safe:hover:-translate-y-0.5">Contact</a></li>
             </ul>
-            <button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false" hidden>
-                <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <button type="button" class="theme-toggle grid shrink-0 place-items-center size-11 cursor-pointer rounded-full border-0 bg-tint p-0 text-accent hover:bg-accent hover:text-on-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-safe:transition motion-safe:hover:-translate-y-0.5" aria-label="Dark mode" aria-pressed="false" hidden>
+                <svg class="size-[22px] fill-none stroke-current dark:hidden" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M20.5 15A8.5 8.5 0 0 1 9 3.5 8.8 8.8 0 1 0 20.5 15Z" />
                 </svg>
-                <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <svg class="size-[22px] fill-none stroke-current hidden dark:block" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
                     <circle cx="12" cy="12" r="4" />
                     <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
                 </svg>
@@ -46,35 +51,35 @@
 
     <main id="main" tabindex="-1">
         <!-- 2. Hero -->
-        <section class="hero">
+        <section class="mx-auto flex w-[90%] max-w-[1050px] flex-col items-center justify-evenly gap-5 pt-8 pb-[18px] text-center motion-safe:animate-fade-in lg:min-h-[min(800px,100svh-94px)] lg:gap-0 lg:pt-9">
             <div>
-                <p class="award">2x Odoo Hackathon Finalist</p>
-                <h1><span class="greeting">I'm</span> <span>Shubham Dangi</span></h1>
-                <p>Frontend Developer based in Ahmedabad, India</p>
+                <p class="inline-block rounded-full bg-tint px-4 py-1.5 text-[14px] font-semibold text-accent"><span aria-hidden="true" class="mr-2.5">&#10022;</span>2x Odoo Hackathon Finalist</p>
+                <h1 class="my-3 text-[clamp(30px,9vw,48px)] leading-[1.1] font-bold tracking-tighter text-accent sm:text-[min(7vw,88px)]"><span class="font-hand leading-none tracking-normal text-text">I'm</span> <span>Shubham Dangi</span></h1>
+                <p class="text-[18px] text-muted">Frontend Developer based in Ahmedabad, India</p>
             </div>
 
-            <div class="intro">
-                <div class="social">
-                    <p>Find me on</p>
-                    <a href="https://github.com/shubh-dangi">GitHub</a>
-                    <a href="https://www.linkedin.com/in/sdx30">LinkedIn</a>
+            <div class="contents lg:mx-auto lg:mt-3 lg:mb-[22px] lg:flex lg:w-full lg:items-center lg:gap-6">
+                <div class="order-1 lg:order-none lg:flex-1">
+                    <p class="inline text-[15px] text-muted lg:block lg:text-[18px]">Find me on</p>
+                    <a class="m-1 inline-block text-[15px] text-accent" href="https://github.com/shubh-dangi">GitHub</a>
+                    <a class="m-1 inline-block text-[15px] text-accent" href="https://www.linkedin.com/in/sdx30">LinkedIn</a>
                 </div>
 
-                <div class="portrait">
-                    <img src="shubham.webp" alt="Illustrated portrait of Shubham Dangi" width="1254" height="1254">
+                <div class="aspect-square w-full max-w-[340px] overflow-hidden rounded-full bg-tint lg:w-[40vw] lg:max-w-[410px]">
+                    <img class="block size-full scale-105 object-cover" src="shubham.webp" alt="Illustrated portrait of Shubham Dangi" width="1254" height="1254">
                 </div>
 
-                <div class="tags">
-                    <span>React</span>
-                    <span class="highlight">Next.js</span>
-                    <span class="highlight">UI Design</span>
-                    <span>Tailwind CSS</span>
+                <div class="order-1 lg:order-none lg:flex-1">
+                    <span class="m-1 inline-block rounded-full px-3.5 py-1 text-[15px] rotate-5 bg-surface inset-ring inset-ring-line">React</span>
+                    <span class="m-1 inline-block rounded-full px-3.5 py-1 text-[15px] -rotate-5 bg-tint text-accent">Next.js</span>
+                    <span class="m-1 inline-block rounded-full px-3.5 py-1 text-[15px] -rotate-5 bg-tint text-accent">UI Design</span>
+                    <span class="m-1 inline-block rounded-full px-3.5 py-1 text-[15px] rotate-5 bg-surface inset-ring inset-ring-line">Tailwind CSS</span>
                 </div>
             </div>
 
-            <div class="actions">
-                <a href="#projects" class="projects-btn">View Projects &rarr;</a>
-                <a href="#contact">Contact Me</a>
+            <div class="inline-flex flex-wrap justify-center gap-1.5 rounded-full border border-solid border-line bg-surface p-[5px]">
+                <a href="#projects" class="inline-block rounded-full px-3 py-2.5 text-[14px] hover:bg-accent-hover hover:text-on-accent motion-safe:hover:-translate-y-0.5 max-[361px]:px-2 lg:px-5 lg:py-[9px] lg:text-[16px] bg-accent text-on-accent">View Projects &rarr;</a>
+                <a href="#contact" class="inline-block rounded-full px-3 py-2.5 text-[14px] hover:bg-accent-hover hover:text-on-accent motion-safe:hover:-translate-y-0.5 max-[361px]:px-2 lg:px-5 lg:py-[9px] lg:text-[16px]">Contact Me</a>
             </div>
         </section>
 
