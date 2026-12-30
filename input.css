@@ -1,13 +1,11 @@
-@layer theme, base, components, utilities;
-@import "tailwindcss/theme.css" layer(theme);
-@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@import "tailwindcss" source(none);
 @source "./index.html";
 @source "./script.js";
 @custom-variant dark (&:where(.dark-mode, .dark-mode *));
 
 @theme inline {
   --color-page: var(--page);
-  --color-text: var(--text);
+  --color-ink: var(--text);
   --color-muted: var(--muted);
   --color-surface: var(--surface);
   --color-tint: var(--tint);
@@ -18,11 +16,13 @@
   --color-field-border: var(--field-border);
   --color-error: var(--error);
   --color-success: var(--success);
+  --font-sans: "Space Grotesk", "Segoe UI", Arial, sans-serif;
   --font-hand: "Caveat", cursive;
 }
 
 @theme {
   --breakpoint-lg: 56.3125rem;
+  --animate-strip: move-right 18s linear infinite;
   --animate-fade-in: fade-in 0.65s ease-out;
 
   @keyframes fade-in {
@@ -30,5 +30,47 @@
       opacity: 0;
       transform: translateY(14px);
     }
+  }
+
+  @keyframes move-right {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+  }
+}
+
+@layer base {
+  body {
+    --page: #faf8f3;
+    --text: #27221e;
+    --muted: #61564a;
+    --surface: #fffdf9;
+    --tint: #f2e7d8;
+    --accent: #784e26;
+    --on-accent: #ffffff;
+    --accent-hover: #5f3a1b;
+    --line: #e2d8ca;
+    --field-border: #8a7867;
+    --error: #a9233c;
+    --success: #246638;
+  }
+
+  .dark-mode {
+    color-scheme: dark;
+    --page: #171614;
+    --text: #f5f1eb;
+    --muted: #cac0b3;
+    --surface: #23211e;
+    --tint: #382e23;
+    --accent: #e1b884;
+    --on-accent: #2b1c10;
+    --accent-hover: #f0cc9e;
+    --line: #484038;
+    --field-border: #a79582;
+    --error: #ffacbb;
+    --success: #a6e4c3;
+  }
+
+  a {
+    @apply font-semibold underline-offset-4 hover:underline focus-visible:underline focus-visible:outline-3 focus-visible:outline-offset-3 motion-safe:transition;
   }
 }
