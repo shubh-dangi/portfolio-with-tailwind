@@ -25,24 +25,26 @@ navbar.addEventListener("keydown", function (event) {
     }
 });
 
-window.matchMedia("(max-width: 599px)").addEventListener("change", closeMenu);
+window.matchMedia("(min-width: 40rem)").addEventListener("change", closeMenu);
 
 // Theme load aur save
 const themeButton = document.querySelector(".theme-toggle");
 themeButton.hidden = false;
 
+function setTheme(isDark) {
+    document.body.classList.toggle("dark-mode", isDark);
+    themeButton.setAttribute("aria-pressed", String(isDark));
+}
+
 try {
-    if (localStorage.getItem("portfolio-theme") === "dark") {
-        document.body.classList.add("dark-mode");
-        themeButton.setAttribute("aria-pressed", "true");
-    }
+    setTheme(localStorage.getItem("portfolio-theme") === "dark");
 } catch {
     // Storage blocked ho to light mode rahega.
 }
 
 themeButton.addEventListener("click", function () {
-    const isDark = document.body.classList.toggle("dark-mode");
-    themeButton.setAttribute("aria-pressed", String(isDark));
+    const isDark = !document.body.classList.contains("dark-mode");
+    setTheme(isDark);
 
     try {
         localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
