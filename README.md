@@ -11,3 +11,7 @@ I rebuilt my portfolio using Tailwind CSS for Day 5 of my internship at CodeSpri
 ## Mobile view
 
 <img src="screenshots/day5-mobile.webp" alt="Mobile menu in dark mode" width="340">
+
+## Commit history
+
+[![Day 5 commit history](screenshots/day5-commits.png)](https://github.com/shubh-dangi/portfolio-with-tailwind/commits/main/)
