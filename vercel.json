@@ -1,0 +1,4 @@
+{
+  "buildCommand": "npm run build && mkdir -p public && cp index.html output.css script.js shubham.webp public/",
+  "outputDirectory": "public"
+}
